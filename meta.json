@@ -1,0 +1,77 @@
+{
+  "flows": [
+    {
+      "channel": "Apple Ads",
+      "term": "qello",
+      "headline": "Over 2,000 concerts. Starting with yours.",
+      "paywall_opens_on": "the year ($89.99, $7.50 a month), headed “Unlock Shakira, Metallica and 2,000+ concerts” over the posters they picked",
+      "note": "asks “Who do you want to see?” with nine of their own posters, then plays the first minutes of the first artist"
+    },
+    {
+      "channel": "Apple Ads",
+      "term": "watch concerts",
+      "headline": "Watch full concerts, start to finish",
+      "paywall_opens_on": "the monthly with its 7 days free, the week shown as Today, Day 6, Day 7",
+      "note": "asks “What music do you love?” and plays the first minutes of a whole show from that genre"
+    },
+    {
+      "channel": "Apple Ads",
+      "term": "nugs: live music lives here",
+      "headline": "The concert films and the stories behind them",
+      "paywall_opens_on": "the year, under Forbes’ “The Netflix of Concert Films and Documentaries” and 4.7 stars",
+      "note": "asks for a show, a story or both and opens on “Give Me a Word: The Collective Soul Story”"
+    }
+  ],
+  "prices": {
+    "yearly": "$89.99",
+    "monthly": "$7.99",
+    "trial": "7 days (monthly only)",
+    "source": "US App Store listing, In-App Purchases (“Annual Subscription”, “Monthly Subscription”), matched to the paywall recorded on the Vietnamese storefront (2.099.000đ / 189.000đ)"
+  },
+  "today": {
+    "text": "every install sees three slides (“Over 2,000 concerts”, “Stream on any device”, “Start my 7-day free trial”), a home with “Start your free trial”, then “Unlock your all-access pass”, and nothing asks what they like",
+    "source": "audit_frames"
+  },
+  "asks": [
+    "Who do you want to see?",
+    "What music do you love?",
+    "What are you in the mood for?"
+  ],
+  "paywall": {
+    "headline": "Unlock Shakira, Metallica and 2,000+ concerts",
+    "uses_answers": true
+  },
+  "rebuild": "each search opens its own first launch: one question about their taste, a lineup from the catalog, the first minutes playing, then a paywall that names what they picked",
+  "ideas": [
+    {
+      "n": 1,
+      "title": "Ask who they love, line up their concerts",
+      "screen": "One question",
+      "outcome": "CR +10–20%"
+    },
+    {
+      "n": 2,
+      "title": "Play the first minutes before the price",
+      "screen": "First win",
+      "outcome": "CR +10–20%"
+    },
+    {
+      "n": 3,
+      "title": "Name their lineup on the pass",
+      "screen": "Paywall",
+      "outcome": "CR +10–15%"
+    },
+    {
+      "n": 4,
+      "title": "One plan selected, the free week spelled out",
+      "screen": "Paywall",
+      "outcome": "CR +5–10% · ARPU +5–10%"
+    },
+    {
+      "n": 5,
+      "title": "Put Forbes and your 4.7 by the plans",
+      "screen": "Paywall",
+      "outcome": "CR +5–10%"
+    }
+  ]
+}
